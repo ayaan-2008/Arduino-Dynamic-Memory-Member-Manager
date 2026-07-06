@@ -2,6 +2,9 @@
 
 ## Overview
 
+<img width="490" height="250" alt="image" src="https://github.com/user-attachments/assets/36efe706-ae2d-42a2-9a91-e670fed0e6a7" />
+
+
 This project demonstrates Dynamic Memory Allocation in Arduino using C++ pointers and heap memory management.
 
 Instead of allocating memory for the maximum number of members, the system allocates memory only for the number of members requested by the user, improving RAM efficiency.
